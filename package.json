@@ -1,7 +1,7 @@
 {
   "name": "fengyue",
   "productName": "Fengyue",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "description": "一竿风月 · 可以真钓鱼的林间池塘动态桌面壁纸",
   "main": "electron/main.js",
   "author": "zishengliu",

@@ -232,6 +232,10 @@ function setAutostart(on) {
         fs.writeFileSync(file, `[Desktop Entry]\nType=Application\nName=一竿风月\nExec="${exec}"\nX-GNOME-Autostart-enabled=true\n`);
       } else if (fs.existsSync(file)) fs.unlinkSync(file);
     } catch (e) { /* 忽略 */ }
+  } else if (process.platform === 'win32') {
+    // 便携版运行时 process.execPath 指向临时解压目录（退出即删），要登记 exe 本身的位置
+    const exe = process.env.PORTABLE_EXECUTABLE_FILE || process.execPath;
+    app.setLoginItemSettings({ openAtLogin: on, path: exe, args: [] });
   } else {
     app.setLoginItemSettings({ openAtLogin: on, openAsHidden: true });
   }
@@ -302,6 +306,8 @@ ipcMain.on('fy:exit-interactive', () => closeInteractive());
 app.on('second-instance', openInteractive);
 app.whenReady().then(() => {
   loadSettings();
+  // 每次启动重新登记一次：exe 挪了位置、或旧版登记了错误路径，都能自己修好
+  if (settings.autostart) setAutostart(true);
   if (process.platform === 'darwin' && app.dock) app.dock.hide();
   rebuildWallpapers();
   buildTray();
