@@ -127,11 +127,10 @@ npm run assets
 
 ### 发布新版本
 
-改好后把 `package.json` 里的版本号改掉，然后：
+改好后把 `package.json` 里的版本号改掉，推到 `main`，然后任选一种：
 
-```bash
-git tag v3.0.1 && git push origin v3.0.1
-```
+- 在仓库的 **Actions → 发布 → Run workflow** 点一下（会按版本号自动打 `v<版本号>` 标签）；
+- 或者推一个标签：`git tag v3.0.1 && git push origin v3.0.1`。
 
 GitHub Actions 会自动构建 Windows / macOS / Linux 安装包和壁纸包，发到 Releases。
 
