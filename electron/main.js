@@ -12,7 +12,7 @@ const desktop = require('./desktop');
 
 const WEB = path.join(__dirname, '..', 'web', 'index.html');
 const PRELOAD = path.join(__dirname, 'preload.js');
-const HOMEPAGE = 'https://github.com/zishengliu/fengyue';
+const HOMEPAGE = 'https://github.com/Chielax-dev/fengyue';
 const SHORTCUT = 'CommandOrControl+Alt+F';
 const BG = '#0d2a26';
 

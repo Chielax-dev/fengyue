@@ -1,6 +1,6 @@
 name: 在线预览
 
-# 把 web/ 发布到 GitHub Pages：https://zishengliu.github.io/fengyue/
+# 把 web/ 发布到 GitHub Pages：https://chielax-dev.github.io/fengyue/
 on:
   push:
     branches: [main]

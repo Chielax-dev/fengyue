@@ -1,15 +1,15 @@
 {
   "name": "fengyue",
   "productName": "Fengyue",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "一竿风月 · 可以真钓鱼的林间池塘动态桌面壁纸",
   "main": "electron/main.js",
-  "author": "zishengliu",
+  "author": "Chielax-dev",
   "license": "MIT",
-  "homepage": "https://github.com/zishengliu/fengyue",
+  "homepage": "https://github.com/Chielax-dev/fengyue",
   "repository": {
     "type": "git",
-    "url": "https://github.com/zishengliu/fengyue.git"
+    "url": "https://github.com/Chielax-dev/fengyue.git"
   },
   "keywords": [
     "wallpaper",
@@ -40,7 +40,7 @@
     "electron-builder": "26.18.0"
   },
   "build": {
-    "appId": "io.github.zishengliu.fengyue",
+    "appId": "io.github.chielax-dev.fengyue",
     "productName": "Fengyue",
     "copyright": "MIT License",
     "npmRebuild": false,

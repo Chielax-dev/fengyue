@@ -9,7 +9,7 @@
 林间一方浅池：乌篷小舟上的蓑笠翁静静垂钓，锦鲤在石底游，螃蟹横着走，青蛙蹲在睡莲叶上，蜻蜓时不时点一下水。
 鼠标划过水面，涟漪一圈套一圈慢慢荡开；点一下水面，渔翁就摇着桨划过去。
 
-[⬇️ 下载](https://github.com/zishengliu/fengyue/releases/latest) · [🌐 在线试玩](https://zishengliu.github.io/fengyue/) · [怎么玩](#怎么玩) · [常见问题](#常见问题)
+[⬇️ 下载](https://github.com/Chielax-dev/fengyue/releases/latest) · [🌐 在线试玩](https://chielax-dev.github.io/fengyue/) · [怎么玩](#怎么玩) · [常见问题](#常见问题)
 
 <img src="docs/demo.webp" width="720" alt="演示：鼠标划水、螃蟹举钳、青蛙跳开、划船">
 
@@ -17,7 +17,7 @@
 
 ## 下载安装
 
-到 **[Releases](https://github.com/zishengliu/fengyue/releases/latest)** 下载适合你的那一个：
+到 **[Releases](https://github.com/Chielax-dev/fengyue/releases/latest)** 下载适合你的那一个：
 
 | 你用的是 | 下载 | 说明 |
 | --- | --- | --- |
@@ -27,7 +27,7 @@
 | macOS（Apple 芯片 / Intel） | `Fengyue-x.y.z-mac-arm64.dmg` / `-mac-x64.dmg` | 首次打开请看[常见问题](#常见问题) |
 | Linux | `Fengyue-x.y.z-linux-x86_64.AppImage` | `chmod +x` 后运行 |
 
-不想装任何东西，也可以直接 **[在浏览器里玩](https://zishengliu.github.io/fengyue/)**（按 F11 全屏）。
+不想装任何东西，也可以直接 **[在浏览器里玩](https://chielax-dev.github.io/fengyue/)**（按 F11 全屏）。
 
 ### 用壁纸软件加载
 
@@ -85,13 +85,16 @@
 **桌面版画面没有铺到桌面上 / 盖住了图标？**
 托盘菜单里点「重新铺到桌面」。还不行的话，用 Lively Wallpaper 加载壁纸包，效果一样。
 
+**装过 3.0.0 / 3.0.1，升级到新版后出现了两个「一竿风月」？**  
+从 3.0.2 起应用 ID 换了，系统会把新版当成另一个程序。在旧版托盘菜单里关掉「开机自启」并退出，再到「设置 → 应用」里卸载旧版（便携版直接删掉旧 exe）即可。
+
 **很卡？**
 画质调到「省电」，帧率调到 20；它需要一块支持 WebGL2 的显卡（近十年的电脑基本都行）。
 
 ## 自己动手
 
 ```bash
-git clone https://github.com/zishengliu/fengyue.git
+git clone https://github.com/Chielax-dev/fengyue.git
 cd fengyue
 npm install
 npm start               # 运行桌面版
