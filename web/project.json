@@ -1,0 +1,150 @@
+{
+  "file": "index.html",
+  "type": "web",
+  "title": "一竿风月 · 池塘",
+  "description": "林间池塘：乌篷小舟上的蓑笠翁静静垂钓，锦鲤、蝌蚪、泥鳅在水里游，螃蟹横着走、小虾一弹一弹，青蛙蹲在睡莲叶上，水黾在水面滑，蜻蜓点水。点击水面划船，浮漂下沉时点击提竿。",
+  "preview": "assets/preview.jpg",
+  "tags": [
+    "Nature",
+    "Relaxing"
+  ],
+  "contentrating": "Everyone",
+  "general": {
+    "supportsaudioprocessing": false,
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "ui_browse_properties_scheme_color",
+        "type": "color",
+        "value": "0.2 0.55 0.48"
+      },
+      "time": {
+        "order": 1,
+        "text": "光线时刻",
+        "type": "combo",
+        "value": "auto",
+        "options": [
+          {
+            "label": "跟随时钟",
+            "value": "auto"
+          },
+          {
+            "label": "清晨",
+            "value": "7"
+          },
+          {
+            "label": "正午",
+            "value": "11"
+          },
+          {
+            "label": "黄昏",
+            "value": "17.8"
+          },
+          {
+            "label": "夜晚",
+            "value": "22.5"
+          },
+          {
+            "label": "昼夜流转（演示）",
+            "value": "cycle"
+          }
+        ]
+      },
+      "ripple": {
+        "order": 2,
+        "text": "鼠标水波强度",
+        "type": "slider",
+        "value": 1,
+        "min": 0,
+        "max": 2,
+        "step": 0.1,
+        "fraction": true,
+        "precision": 1
+      },
+      "fish": {
+        "order": 3,
+        "text": "锦鲤数量",
+        "type": "slider",
+        "value": 16,
+        "min": 0,
+        "max": 30,
+        "step": 1
+      },
+      "leaves": {
+        "order": 4,
+        "text": "落叶密度",
+        "type": "slider",
+        "value": 1,
+        "min": 0.3,
+        "max": 2,
+        "step": 0.1,
+        "fraction": true,
+        "precision": 1
+      },
+      "fishing": {
+        "order": 5,
+        "text": "垂钓",
+        "type": "combo",
+        "value": "interactive",
+        "options": [
+          {
+            "label": "咬钩时我来提竿",
+            "value": "interactive"
+          },
+          {
+            "label": "渔翁自己钓",
+            "value": "auto"
+          },
+          {
+            "label": "不钓鱼",
+            "value": "off"
+          }
+        ]
+      },
+      "sail": {
+        "order": 6,
+        "text": "点击水面划船",
+        "type": "bool",
+        "value": true
+      },
+      "wander": {
+        "order": 7,
+        "text": "久不操作时自己换个钓位",
+        "type": "bool",
+        "value": true
+      },
+      "toast": {
+        "order": 8,
+        "text": "钓到鱼时显示渔获卡",
+        "type": "bool",
+        "value": true
+      },
+      "clock": {
+        "order": 9,
+        "text": "显示时钟",
+        "type": "bool",
+        "value": false
+      },
+      "quality": {
+        "order": 10,
+        "text": "画质",
+        "type": "combo",
+        "value": "medium",
+        "options": [
+          {
+            "label": "高",
+            "value": "high"
+          },
+          {
+            "label": "中",
+            "value": "medium"
+          },
+          {
+            "label": "省电",
+            "value": "low"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一竿风月 · 池塘</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="c" aria-label="林间池塘：落叶漂浮，锦鲤游动，一叶乌篷小舟上的渔翁在垂钓。点击水面划船，浮漂下沉时点击提竿"></canvas>
+  <div id="clock"></div>
+  <div id="toast"></div>
+  <div id="card" aria-live="polite">
+    <div class="top"><svg class="ico" viewBox="0 0 40 20" aria-hidden="true"><path d="M3 10C9 2.5 24 2 31 10C24 18 9 17.5 3 10Z M31 10L39 3.5L37.5 10L39 16.5Z"/><circle cx="9" cy="8.6" r="1.4" fill="#fff"/></svg><span class="where"></span><span class="badge">新纪录</span></div>
+    <div class="mid"><span class="name"></span><span class="len"><b></b>厘米</span></div>
+    <div class="en"></div>
+    <div class="desc"></div>
+  </div>
+  <div id="tally"><svg class="ico" viewBox="0 0 40 20" aria-hidden="true"><path d="M3 10C9 2.5 24 2 31 10C24 18 9 17.5 3 10Z M31 10L39 3.5L37.5 10L39 16.5Z"/><circle cx="9" cy="8.6" r="1.4" fill="#fff"/></svg><span></span></div>
+  <div id="bang">!</div>
+  <div id="msg"></div>
+  <script src="js/config.js"></script>
+  <script src="js/assets.js"></script>
+  <script src="js/boat3d.js"></script>
+  <script src="js/pond.js"></script>
+</body>
+</html>

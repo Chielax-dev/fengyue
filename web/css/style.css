@@ -1,0 +1,69 @@
+html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #071512; }
+body { opacity: 0; transition: opacity 1.6s ease; }
+body.ready { opacity: 1; }
+#c { position: fixed; inset: 0; width: 100%; height: 100%; display: block; cursor: default; touch-action: none; }
+#msg { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #cfe; font: 15px sans-serif; }
+#clock {
+  position: fixed; left: 50%; top: 13vh; transform: translateX(-50%);
+  text-align: center; color: rgba(236, 255, 246, 0.9); pointer-events: none;
+  text-shadow: 0 0 18px rgba(120, 255, 210, 0.35); opacity: 0; transition: opacity 1s ease;
+  font-family: "Segoe UI Light", "PingFang SC", "Microsoft YaHei", sans-serif; font-weight: 300;
+}
+#clock.on { opacity: 1; }
+#clock .hm { font-size: clamp(44px, 5.4vw, 92px); letter-spacing: 0.08em; line-height: 1; }
+#clock .date { margin-top: 10px; font-size: clamp(12px, 0.95vw, 16px); letter-spacing: 0.25em; opacity: 0.8; }
+.fps { position: fixed; left: 8px; top: 8px; font: 12px monospace; color: #fff; background: rgba(0,0,0,.5); padding: 3px 6px; z-index: 9; }
+#toast {
+  position: fixed; left: 50%; bottom: 10vh; transform: translate(-50%, 8px);
+  text-align: center; pointer-events: none; opacity: 0; transition: opacity 0.8s ease, transform 0.8s ease;
+  color: rgba(244, 238, 214, 0.95); text-shadow: 0 1px 12px rgba(0, 30, 24, 0.9), 0 0 2px rgba(0, 0, 0, 0.6);
+  font-family: "Kaiti SC", "STKaiti", "KaiTi", "PingFang SC", "Microsoft YaHei", serif;
+}
+#toast.on { opacity: 1; transform: translate(-50%, 0); }
+#toast .t1 { font-size: clamp(18px, 1.6vw, 28px); letter-spacing: 0.2em; }
+#toast .t2 { margin-top: 6px; font-size: clamp(11px, 0.85vw, 14px); letter-spacing: 0.18em; opacity: 0.75; font-family: "PingFang SC", "Microsoft YaHei", sans-serif; }
+#toast.quiet .t1 { font-size: clamp(14px, 1.1vw, 18px); opacity: 0.75; }
+
+/* 渔获卡（参照“浅水垂钓”的样式） */
+#card {
+  position: fixed; left: 6vw; top: 36vh; width: clamp(280px, 21vw, 380px); box-sizing: border-box;
+  padding: 16px 20px 18px; border-radius: 18px; background: rgba(251, 248, 238, 0.97); color: #25312c;
+  box-shadow: 0 14px 36px rgba(0, 32, 26, 0.32), 0 2px 0 rgba(255, 255, 255, 0.6) inset;
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", sans-serif; pointer-events: none;
+  opacity: 0; transform: translateX(-18px) scale(0.98); transition: opacity 0.45s ease, transform 0.45s ease;
+}
+#card.on { opacity: 1; transform: none; }
+#card .top { display: flex; align-items: center; gap: 8px; }
+#card .ico { width: 30px; height: 15px; fill: #f0a03a; }
+#card .where { font-size: 12px; color: #5d6d65; background: #e9efe7; padding: 3px 10px; border-radius: 999px; letter-spacing: 0.08em; }
+#card .badge { margin-left: auto; font-size: 12px; color: #fff; background: #e2533d; padding: 3px 10px; border-radius: 999px; letter-spacing: 0.1em; display: none; }
+#card.new .badge { display: inline-block; }
+#card .mid { display: flex; align-items: baseline; justify-content: space-between; margin-top: 12px; }
+#card .name { font-size: clamp(24px, 1.9vw, 32px); font-weight: 800; letter-spacing: 0.08em; }
+#card .len { font-size: 13px; color: #6b766f; }
+#card .len b { font-size: clamp(22px, 1.6vw, 28px); color: #e2533d; margin-right: 2px; font-weight: 800; }
+#card .en { font-size: 12px; color: #8b9690; letter-spacing: 0.1em; margin-top: 2px; }
+#card .desc { margin-top: 10px; font-size: 13px; line-height: 1.65; color: #4c5953; }
+#tally {
+  position: fixed; right: 2vw; bottom: 3vh; display: flex; align-items: center; gap: 6px;
+  padding: 6px 14px 6px 10px; border-radius: 999px; background: rgba(251, 248, 238, 0.9); color: #33413b;
+  font: 13px "PingFang SC", "Microsoft YaHei", sans-serif; box-shadow: 0 6px 18px rgba(0, 32, 26, 0.25);
+  pointer-events: none; opacity: 0; transition: opacity 0.6s ease;
+}
+#tally.on { opacity: 1; }
+#tally .ico { width: 24px; height: 12px; fill: #3d8f73; }
+/* 咬钩提示：浮漂上方一个橙色的“！” */
+#bang {
+  position: fixed; left: 0; top: 0; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%;
+  display: grid; place-items: center; background: #f2953a; border: 3px solid #fff6e2; color: #fff;
+  font: 900 20px/1 "Arial Black", "PingFang SC", sans-serif; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  pointer-events: none; opacity: 0; transition: opacity 0.15s;
+}
+#bang.on { opacity: 1; animation: bang 0.42s ease-in-out infinite alternate; }
+@keyframes bang { from { transform: scale(0.9) translateY(2px); } to { transform: scale(1.1) translateY(-3px); } }
+.esc-hint {
+  position: fixed; left: 50%; top: 4vh; transform: translateX(-50%); padding: 8px 18px; border-radius: 999px;
+  background: rgba(251, 248, 238, 0.9); color: #33413b; font: 14px "PingFang SC", "Microsoft YaHei", sans-serif;
+  letter-spacing: 0.08em; box-shadow: 0 6px 18px rgba(0, 32, 26, 0.25); pointer-events: none; transition: opacity 1s ease;
+}
+.esc-hint.off { opacity: 0; }

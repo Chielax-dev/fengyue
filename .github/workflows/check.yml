@@ -1,0 +1,19 @@
+name: 检查
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 语法与配置检查
+        run: node scripts/check.js
+      - name: 打壁纸包
+        run: node scripts/pack-wallpaper.js

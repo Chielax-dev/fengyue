@@ -1,0 +1,87 @@
+{
+  "time": {
+    "type": "dropdown",
+    "value": 0,
+    "text": "光线时刻",
+    "items": [
+      "跟随时钟",
+      "清晨",
+      "正午",
+      "黄昏",
+      "夜晚",
+      "昼夜流转（演示）"
+    ]
+  },
+  "ripple": {
+    "type": "slider",
+    "value": 1,
+    "min": 0,
+    "max": 2,
+    "step": 0.1,
+    "text": "鼠标水波强度"
+  },
+  "fish": {
+    "type": "slider",
+    "value": 16,
+    "min": 0,
+    "max": 30,
+    "step": 1,
+    "text": "锦鲤数量"
+  },
+  "leaves": {
+    "type": "slider",
+    "value": 1,
+    "min": 0.3,
+    "max": 2,
+    "step": 0.1,
+    "text": "落叶密度"
+  },
+  "fishing": {
+    "type": "dropdown",
+    "value": 0,
+    "text": "垂钓",
+    "items": [
+      "咬钩时我来提竿",
+      "渔翁自己钓",
+      "不钓鱼"
+    ]
+  },
+  "sail": {
+    "type": "checkbox",
+    "value": true,
+    "text": "点击水面划船"
+  },
+  "wander": {
+    "type": "checkbox",
+    "value": true,
+    "text": "久不操作时自己换个钓位"
+  },
+  "toast": {
+    "type": "checkbox",
+    "value": true,
+    "text": "钓到鱼时显示渔获卡"
+  },
+  "clock": {
+    "type": "checkbox",
+    "value": false,
+    "text": "显示时钟"
+  },
+  "quality": {
+    "type": "dropdown",
+    "value": 1,
+    "text": "画质",
+    "items": [
+      "高",
+      "中",
+      "省电"
+    ]
+  },
+  "fps": {
+    "type": "slider",
+    "value": 60,
+    "min": 15,
+    "max": 60,
+    "step": 5,
+    "text": "帧率上限"
+  }
+}

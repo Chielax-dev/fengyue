@@ -1,0 +1,14 @@
+{
+  "AppVersion": "3.0.0.0",
+  "Title": "一竿风月 · 池塘",
+  "Thumbnail": "assets/thumbnail.jpg",
+  "Preview": "assets/preview.jpg",
+  "Desc": "林间池塘：乌篷小舟上的蓑笠翁静静垂钓，锦鲤、蝌蚪、泥鳅在水里游，螃蟹横着走、小虾一弹一弹，青蛙蹲在睡莲叶上，水黾在水面滑，蜻蜓点水。点击水面划船，浮漂下沉时点击提竿。",
+  "Author": "zishengliu",
+  "License": "MIT",
+  "Contact": "https://github.com/zishengliu/fengyue",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": null,
+  "IsAbsolutePath": false
+}
